@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+@media only screen and (max-width: 600px){
+	
+	body{
+		width:90%;
+		margin-left:5%;
+		margin-right:5%;}
+	
+	header{
+		height:225px;
+		line-height:105px;}
+	
+	.topnav a {
+		width:100%;
+		background-color:#F79D65;
+		border-style: solid;
+		border-width:1px;
+		border-color:#323232;}
+	
+	.textpic{
+		padding:0px;
+		width:50%;
+	}
+	
+	
+}
